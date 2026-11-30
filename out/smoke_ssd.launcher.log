@@ -1,0 +1,2 @@
+ssd scienceqa seed 42 -> /workspace/ssd1374/out/smoke_ssd
+finished with exit code 0; log: /workspace/ssd1374/out/smoke_ssd/train.log

@@ -1,0 +1,1502 @@
+[
+  {
+    "mode": "student",
+    "item": 57,
+    "reference": "C",
+    "extracted": "<reasoning>\nWe are given a reaction involving three react",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nWe are given a reaction involving three react",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "We",
+        "cat": "function_word",
+        "kl_ts": 7.206,
+        "kl_st": 5.743,
+        "src": "student"
+      },
+      {
+        "pos": 8,
+        "tok": " reaction",
+        "cat": "content_word",
+        "kl_ts": 0.579,
+        "kl_st": 0.363,
+        "src": "student"
+      },
+      {
+        "pos": 10,
+        "tok": " three",
+        "cat": "content_word",
+        "kl_ts": 0.311,
+        "kl_st": 0.297,
+        "src": "student"
+      },
+      {
+        "pos": 11,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 0.15,
+        "kl_st": 0.179,
+        "src": "student"
+      },
+      {
+        "pos": 9,
+        "tok": " involving",
+        "cat": "content_word",
+        "kl_ts": 0.039,
+        "kl_st": 0.052,
+        "src": "student"
+      },
+      {
+        "pos": 7,
+        "tok": " a",
+        "cat": "function_word",
+        "kl_ts": 0.002,
+        "kl_st": 0.008,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "student",
+    "item": 82,
+    "reference": "B",
+    "extracted": "<reasoning>\nWe are given three reactants separated by",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nWe are given three reactants separated by",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "We",
+        "cat": "function_word",
+        "kl_ts": 8.711,
+        "kl_st": 1.137,
+        "src": "student"
+      },
+      {
+        "pos": 10,
+        "tok": " separated",
+        "cat": "content_word",
+        "kl_ts": 0.475,
+        "kl_st": 0.985,
+        "src": "student"
+      },
+      {
+        "pos": 7,
+        "tok": " three",
+        "cat": "content_word",
+        "kl_ts": 0.33,
+        "kl_st": 0.902,
+        "src": "student"
+      },
+      {
+        "pos": 8,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 0.011,
+        "kl_st": 0.035,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "student"
+      },
+      {
+        "pos": 2,
+        "tok": "ing",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 3,
+        "tok": ">\n",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "student",
+    "item": 180,
+    "reference": "B",
+    "extracted": "<reasoning>\nWe are given a reaction involving two react",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nWe are given a reaction involving two react",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "We",
+        "cat": "function_word",
+        "kl_ts": 4.057,
+        "kl_st": 0.692,
+        "src": "student"
+      },
+      {
+        "pos": 11,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 0.217,
+        "kl_st": 0.111,
+        "src": "student"
+      },
+      {
+        "pos": 9,
+        "tok": " involving",
+        "cat": "content_word",
+        "kl_ts": 0.069,
+        "kl_st": 0.088,
+        "src": "student"
+      },
+      {
+        "pos": 7,
+        "tok": " a",
+        "cat": "function_word",
+        "kl_ts": 0.023,
+        "kl_st": 0.111,
+        "src": "student"
+      },
+      {
+        "pos": 8,
+        "tok": " reaction",
+        "cat": "content_word",
+        "kl_ts": 0.001,
+        "kl_st": 0.001,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "student"
+      },
+      {
+        "pos": 2,
+        "tok": "ing",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "student",
+    "item": 482,
+    "reference": "B",
+    "extracted": "<reasoning>\nWe are given a SMILES string:",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nWe are given a SMILES string:",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "We",
+        "cat": "function_word",
+        "kl_ts": 6.009,
+        "kl_st": 12.481,
+        "src": "student"
+      },
+      {
+        "pos": 11,
+        "tok": ":",
+        "cat": "markup_punct",
+        "kl_ts": 5.127,
+        "kl_st": 2.019,
+        "src": "student"
+      },
+      {
+        "pos": 7,
+        "tok": " a",
+        "cat": "function_word",
+        "kl_ts": 1.252,
+        "kl_st": 1.85,
+        "src": "student"
+      },
+      {
+        "pos": 10,
+        "tok": " string",
+        "cat": "content_word",
+        "kl_ts": 0.307,
+        "kl_st": 0.092,
+        "src": "student"
+      },
+      {
+        "pos": 8,
+        "tok": " SM",
+        "cat": "content_word",
+        "kl_ts": 0.033,
+        "kl_st": 0.015,
+        "src": "student"
+      },
+      {
+        "pos": 6,
+        "tok": " given",
+        "cat": "content_word",
+        "kl_ts": 0.02,
+        "kl_st": 0.008,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "teacher",
+    "item": 57,
+    "reference": "C",
+    "extracted": "<reasoning>\nThe given reactants and reagents are",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nThe given reactants and reagents are",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "The",
+        "cat": "function_word",
+        "kl_ts": 7.206,
+        "kl_st": 5.743,
+        "src": "teacher"
+      },
+      {
+        "pos": 6,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 0.848,
+        "kl_st": 3.168,
+        "src": "teacher"
+      },
+      {
+        "pos": 5,
+        "tok": " given",
+        "cat": "content_word",
+        "kl_ts": 0.608,
+        "kl_st": 0.249,
+        "src": "teacher"
+      },
+      {
+        "pos": 8,
+        "tok": " and",
+        "cat": "function_word",
+        "kl_ts": 0.419,
+        "kl_st": 1.047,
+        "src": "teacher"
+      },
+      {
+        "pos": 11,
+        "tok": " are",
+        "cat": "function_word",
+        "kl_ts": 0.004,
+        "kl_st": 0.001,
+        "src": "teacher"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "teacher"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "teacher"
+      },
+      {
+        "pos": 2,
+        "tok": "ing",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "teacher"
+      }
+    ]
+  },
+  {
+    "mode": "teacher",
+    "item": 82,
+    "reference": "B",
+    "extracted": "<reasoning>\nThe given reactants are:\n1.",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nThe given reactants are:\n1.",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "The",
+        "cat": "function_word",
+        "kl_ts": 8.711,
+        "kl_st": 1.137,
+        "src": "teacher"
+      },
+      {
+        "pos": 9,
+        "tok": ":\n",
+        "cat": "markup_punct",
+        "kl_ts": 1.856,
+        "kl_st": 0.767,
+        "src": "teacher"
+      },
+      {
+        "pos": 8,
+        "tok": " are",
+        "cat": "function_word",
+        "kl_ts": 0.91,
+        "kl_st": 1.459,
+        "src": "teacher"
+      },
+      {
+        "pos": 5,
+        "tok": " given",
+        "cat": "content_word",
+        "kl_ts": 0.013,
+        "kl_st": 0.019,
+        "src": "teacher"
+      },
+      {
+        "pos": 6,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 0.003,
+        "kl_st": 0.009,
+        "src": "teacher"
+      },
+      {
+        "pos": 10,
+        "tok": "1",
+        "cat": "number",
+        "kl_ts": 0.003,
+        "kl_st": 0.006,
+        "src": "teacher"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "teacher"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "teacher"
+      }
+    ]
+  },
+  {
+    "mode": "teacher",
+    "item": 180,
+    "reference": "B",
+    "extracted": "<reasoning>\nThe reactants are given as:\n\n1",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nThe reactants are given as:\n\n1",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "The",
+        "cat": "function_word",
+        "kl_ts": 4.057,
+        "kl_st": 0.692,
+        "src": "teacher"
+      },
+      {
+        "pos": 5,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 1.825,
+        "kl_st": 1.281,
+        "src": "teacher"
+      },
+      {
+        "pos": 8,
+        "tok": " given",
+        "cat": "content_word",
+        "kl_ts": 0.49,
+        "kl_st": 0.177,
+        "src": "teacher"
+      },
+      {
+        "pos": 10,
+        "tok": ":\n\n",
+        "cat": "markup_punct",
+        "kl_ts": 0.1,
+        "kl_st": 0.098,
+        "src": "teacher"
+      },
+      {
+        "pos": 7,
+        "tok": " are",
+        "cat": "function_word",
+        "kl_ts": 0.078,
+        "kl_st": 0.104,
+        "src": "teacher"
+      },
+      {
+        "pos": 9,
+        "tok": " as",
+        "cat": "function_word",
+        "kl_ts": 0.036,
+        "kl_st": 0.03,
+        "src": "teacher"
+      },
+      {
+        "pos": 11,
+        "tok": "1",
+        "cat": "number",
+        "kl_ts": 0.002,
+        "kl_st": 0.004,
+        "src": "teacher"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "teacher"
+      }
+    ]
+  },
+  {
+    "mode": "teacher",
+    "item": 482,
+    "reference": "B",
+    "extracted": "<reasoning>\nThe question asks for the molar weight",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nThe question asks for the molar weight",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "The",
+        "cat": "function_word",
+        "kl_ts": 6.009,
+        "kl_st": 12.481,
+        "src": "teacher"
+      },
+      {
+        "pos": 5,
+        "tok": " question",
+        "cat": "content_word",
+        "kl_ts": 5.413,
+        "kl_st": 10.071,
+        "src": "teacher"
+      },
+      {
+        "pos": 11,
+        "tok": " weight",
+        "cat": "content_word",
+        "kl_ts": 0.682,
+        "kl_st": 0.858,
+        "src": "teacher"
+      },
+      {
+        "pos": 6,
+        "tok": " asks",
+        "cat": "content_word",
+        "kl_ts": 0.011,
+        "kl_st": 0.026,
+        "src": "teacher"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "teacher"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "teacher"
+      },
+      {
+        "pos": 2,
+        "tok": "ing",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "teacher"
+      },
+      {
+        "pos": 3,
+        "tok": ">\n",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "teacher"
+      }
+    ]
+  },
+  {
+    "mode": "ssd@0.5",
+    "item": 57,
+    "reference": "C",
+    "extracted": "<reasoning>\nThe given reactants and reagents are",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nThe given reactants and reagents are",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "The",
+        "cat": "function_word",
+        "kl_ts": 7.206,
+        "kl_st": 5.743,
+        "src": "teacher"
+      },
+      {
+        "pos": 6,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 0.848,
+        "kl_st": 3.168,
+        "src": "teacher"
+      },
+      {
+        "pos": 5,
+        "tok": " given",
+        "cat": "content_word",
+        "kl_ts": 0.608,
+        "kl_st": 0.249,
+        "src": "student"
+      },
+      {
+        "pos": 8,
+        "tok": " and",
+        "cat": "function_word",
+        "kl_ts": 0.419,
+        "kl_st": 1.047,
+        "src": "teacher"
+      },
+      {
+        "pos": 11,
+        "tok": " are",
+        "cat": "function_word",
+        "kl_ts": 0.004,
+        "kl_st": 0.001,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "student"
+      },
+      {
+        "pos": 2,
+        "tok": "ing",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "ssd@0.5",
+    "item": 82,
+    "reference": "B",
+    "extracted": "<reasoning>\nThe given reactants are:\n1.",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nThe given reactants are:\n1.",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "The",
+        "cat": "function_word",
+        "kl_ts": 8.711,
+        "kl_st": 1.137,
+        "src": "teacher"
+      },
+      {
+        "pos": 9,
+        "tok": ":\n",
+        "cat": "markup_punct",
+        "kl_ts": 1.856,
+        "kl_st": 0.767,
+        "src": "teacher"
+      },
+      {
+        "pos": 8,
+        "tok": " are",
+        "cat": "function_word",
+        "kl_ts": 0.91,
+        "kl_st": 1.459,
+        "src": "teacher"
+      },
+      {
+        "pos": 5,
+        "tok": " given",
+        "cat": "content_word",
+        "kl_ts": 0.013,
+        "kl_st": 0.019,
+        "src": "student"
+      },
+      {
+        "pos": 6,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 0.003,
+        "kl_st": 0.009,
+        "src": "student"
+      },
+      {
+        "pos": 10,
+        "tok": "1",
+        "cat": "number",
+        "kl_ts": 0.003,
+        "kl_st": 0.006,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "ssd@0.5",
+    "item": 180,
+    "reference": "B",
+    "extracted": "<reasoning>\nThe reactants are given as:\n\n1",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nThe reactants are given as:\n\n1",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "The",
+        "cat": "function_word",
+        "kl_ts": 4.057,
+        "kl_st": 0.692,
+        "src": "teacher"
+      },
+      {
+        "pos": 5,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 1.825,
+        "kl_st": 1.281,
+        "src": "teacher"
+      },
+      {
+        "pos": 8,
+        "tok": " given",
+        "cat": "content_word",
+        "kl_ts": 0.49,
+        "kl_st": 0.177,
+        "src": "student"
+      },
+      {
+        "pos": 10,
+        "tok": ":\n\n",
+        "cat": "markup_punct",
+        "kl_ts": 0.1,
+        "kl_st": 0.098,
+        "src": "student"
+      },
+      {
+        "pos": 7,
+        "tok": " are",
+        "cat": "function_word",
+        "kl_ts": 0.078,
+        "kl_st": 0.104,
+        "src": "student"
+      },
+      {
+        "pos": 9,
+        "tok": " as",
+        "cat": "function_word",
+        "kl_ts": 0.036,
+        "kl_st": 0.03,
+        "src": "student"
+      },
+      {
+        "pos": 11,
+        "tok": "1",
+        "cat": "number",
+        "kl_ts": 0.002,
+        "kl_st": 0.004,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "ssd@0.5",
+    "item": 482,
+    "reference": "B",
+    "extracted": "<reasoning>\nThe question asks for the molar weight",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nThe question asks for the molar weight",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "The",
+        "cat": "function_word",
+        "kl_ts": 6.009,
+        "kl_st": 12.481,
+        "src": "teacher"
+      },
+      {
+        "pos": 5,
+        "tok": " question",
+        "cat": "content_word",
+        "kl_ts": 5.413,
+        "kl_st": 10.071,
+        "src": "teacher"
+      },
+      {
+        "pos": 11,
+        "tok": " weight",
+        "cat": "content_word",
+        "kl_ts": 0.682,
+        "kl_st": 0.858,
+        "src": "teacher"
+      },
+      {
+        "pos": 6,
+        "tok": " asks",
+        "cat": "content_word",
+        "kl_ts": 0.011,
+        "kl_st": 0.026,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 2,
+        "tok": "ing",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 3,
+        "tok": ">\n",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "ssd@1.0",
+    "item": 57,
+    "reference": "C",
+    "extracted": "<reasoning>\nThe given reactants and reagents are",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nThe given reactants and reagents are",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "The",
+        "cat": "function_word",
+        "kl_ts": 7.206,
+        "kl_st": 5.743,
+        "src": "teacher"
+      },
+      {
+        "pos": 6,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 0.848,
+        "kl_st": 3.168,
+        "src": "teacher"
+      },
+      {
+        "pos": 5,
+        "tok": " given",
+        "cat": "content_word",
+        "kl_ts": 0.608,
+        "kl_st": 0.249,
+        "src": "student"
+      },
+      {
+        "pos": 8,
+        "tok": " and",
+        "cat": "function_word",
+        "kl_ts": 0.419,
+        "kl_st": 1.047,
+        "src": "teacher"
+      },
+      {
+        "pos": 11,
+        "tok": " are",
+        "cat": "function_word",
+        "kl_ts": 0.004,
+        "kl_st": 0.001,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "student"
+      },
+      {
+        "pos": 2,
+        "tok": "ing",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "ssd@1.0",
+    "item": 82,
+    "reference": "B",
+    "extracted": "<reasoning>\nThe given reactants are:\n\n1.",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nThe given reactants are:\n\n1.",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "The",
+        "cat": "function_word",
+        "kl_ts": 8.711,
+        "kl_st": 1.137,
+        "src": "teacher"
+      },
+      {
+        "pos": 9,
+        "tok": ":\n\n",
+        "cat": "markup_punct",
+        "kl_ts": 1.856,
+        "kl_st": 0.767,
+        "src": "student"
+      },
+      {
+        "pos": 8,
+        "tok": " are",
+        "cat": "function_word",
+        "kl_ts": 0.91,
+        "kl_st": 1.459,
+        "src": "teacher"
+      },
+      {
+        "pos": 5,
+        "tok": " given",
+        "cat": "content_word",
+        "kl_ts": 0.013,
+        "kl_st": 0.019,
+        "src": "student"
+      },
+      {
+        "pos": 6,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 0.003,
+        "kl_st": 0.009,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "student"
+      },
+      {
+        "pos": 2,
+        "tok": "ing",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "ssd@1.0",
+    "item": 180,
+    "reference": "B",
+    "extracted": "<reasoning>\nWe are given a reaction involving two react",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nWe are given a reaction involving two react",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "We",
+        "cat": "function_word",
+        "kl_ts": 4.057,
+        "kl_st": 0.692,
+        "src": "student"
+      },
+      {
+        "pos": 11,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 0.217,
+        "kl_st": 0.111,
+        "src": "student"
+      },
+      {
+        "pos": 9,
+        "tok": " involving",
+        "cat": "content_word",
+        "kl_ts": 0.069,
+        "kl_st": 0.088,
+        "src": "student"
+      },
+      {
+        "pos": 7,
+        "tok": " a",
+        "cat": "function_word",
+        "kl_ts": 0.023,
+        "kl_st": 0.111,
+        "src": "student"
+      },
+      {
+        "pos": 8,
+        "tok": " reaction",
+        "cat": "content_word",
+        "kl_ts": 0.001,
+        "kl_st": 0.001,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "student"
+      },
+      {
+        "pos": 2,
+        "tok": "ing",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "ssd@1.0",
+    "item": 482,
+    "reference": "B",
+    "extracted": "<reasoning>\nThe question asks for the molar mass",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nThe question asks for the molar mass",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "The",
+        "cat": "function_word",
+        "kl_ts": 6.009,
+        "kl_st": 12.481,
+        "src": "teacher"
+      },
+      {
+        "pos": 5,
+        "tok": " question",
+        "cat": "content_word",
+        "kl_ts": 5.413,
+        "kl_st": 10.071,
+        "src": "teacher"
+      },
+      {
+        "pos": 11,
+        "tok": " mass",
+        "cat": "content_word",
+        "kl_ts": 0.682,
+        "kl_st": 0.858,
+        "src": "student"
+      },
+      {
+        "pos": 6,
+        "tok": " asks",
+        "cat": "content_word",
+        "kl_ts": 0.011,
+        "kl_st": 0.026,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 2,
+        "tok": "ing",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 3,
+        "tok": ">\n",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "ssd@2.0",
+    "item": 57,
+    "reference": "C",
+    "extracted": "<reasoning>\nThe given reactants and reagents are",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nThe given reactants and reagents are",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "The",
+        "cat": "function_word",
+        "kl_ts": 7.206,
+        "kl_st": 5.743,
+        "src": "teacher"
+      },
+      {
+        "pos": 6,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 0.848,
+        "kl_st": 3.168,
+        "src": "teacher"
+      },
+      {
+        "pos": 5,
+        "tok": " given",
+        "cat": "content_word",
+        "kl_ts": 0.608,
+        "kl_st": 0.249,
+        "src": "student"
+      },
+      {
+        "pos": 8,
+        "tok": " and",
+        "cat": "function_word",
+        "kl_ts": 0.419,
+        "kl_st": 1.047,
+        "src": "student"
+      },
+      {
+        "pos": 11,
+        "tok": " are",
+        "cat": "function_word",
+        "kl_ts": 0.004,
+        "kl_st": 0.001,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "student"
+      },
+      {
+        "pos": 2,
+        "tok": "ing",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "ssd@2.0",
+    "item": 82,
+    "reference": "B",
+    "extracted": "<reasoning>\nWe are given three reactants separated by",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nWe are given three reactants separated by",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "We",
+        "cat": "function_word",
+        "kl_ts": 8.711,
+        "kl_st": 1.137,
+        "src": "student"
+      },
+      {
+        "pos": 10,
+        "tok": " separated",
+        "cat": "content_word",
+        "kl_ts": 0.475,
+        "kl_st": 0.985,
+        "src": "student"
+      },
+      {
+        "pos": 7,
+        "tok": " three",
+        "cat": "content_word",
+        "kl_ts": 0.33,
+        "kl_st": 0.902,
+        "src": "student"
+      },
+      {
+        "pos": 8,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 0.011,
+        "kl_st": 0.035,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "student"
+      },
+      {
+        "pos": 2,
+        "tok": "ing",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 3,
+        "tok": ">\n",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "ssd@2.0",
+    "item": 180,
+    "reference": "B",
+    "extracted": "<reasoning>\nWe are given a reaction involving two react",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nWe are given a reaction involving two react",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "We",
+        "cat": "function_word",
+        "kl_ts": 4.057,
+        "kl_st": 0.692,
+        "src": "student"
+      },
+      {
+        "pos": 11,
+        "tok": " react",
+        "cat": "content_word",
+        "kl_ts": 0.217,
+        "kl_st": 0.111,
+        "src": "student"
+      },
+      {
+        "pos": 9,
+        "tok": " involving",
+        "cat": "content_word",
+        "kl_ts": 0.069,
+        "kl_st": 0.088,
+        "src": "student"
+      },
+      {
+        "pos": 7,
+        "tok": " a",
+        "cat": "function_word",
+        "kl_ts": 0.023,
+        "kl_st": 0.111,
+        "src": "student"
+      },
+      {
+        "pos": 8,
+        "tok": " reaction",
+        "cat": "content_word",
+        "kl_ts": 0.001,
+        "kl_st": 0.001,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": 0.0,
+        "kl_st": -0.0,
+        "src": "student"
+      },
+      {
+        "pos": 2,
+        "tok": "ing",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      }
+    ]
+  },
+  {
+    "mode": "ssd@2.0",
+    "item": 482,
+    "reference": "B",
+    "extracted": "<reasoning>\nThe question asks for the molar mass",
+    "correct": false,
+    "truncated": true,
+    "text": "<reasoning>\nThe question asks for the molar mass",
+    "top_kl_ts": [
+      {
+        "pos": 4,
+        "tok": "The",
+        "cat": "function_word",
+        "kl_ts": 6.009,
+        "kl_st": 12.481,
+        "src": "teacher"
+      },
+      {
+        "pos": 5,
+        "tok": " question",
+        "cat": "content_word",
+        "kl_ts": 5.413,
+        "kl_st": 10.071,
+        "src": "teacher"
+      },
+      {
+        "pos": 11,
+        "tok": " mass",
+        "cat": "content_word",
+        "kl_ts": 0.682,
+        "kl_st": 0.858,
+        "src": "student"
+      },
+      {
+        "pos": 6,
+        "tok": " asks",
+        "cat": "content_word",
+        "kl_ts": 0.011,
+        "kl_st": 0.026,
+        "src": "student"
+      },
+      {
+        "pos": 0,
+        "tok": "<",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 1,
+        "tok": "reason",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 2,
+        "tok": "ing",
+        "cat": "content_word",
+        "kl_ts": -0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      },
+      {
+        "pos": 3,
+        "tok": ">\n",
+        "cat": "markup_punct",
+        "kl_ts": 0.0,
+        "kl_st": 0.0,
+        "src": "student"
+      }
+    ]
+  }
+]

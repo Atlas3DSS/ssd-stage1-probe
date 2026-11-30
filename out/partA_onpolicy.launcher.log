@@ -1,0 +1,2 @@
+onpolicy scienceqa seed 42 -> /workspace/ssd1374/out/partA_onpolicy
+finished with exit code 0; log: /workspace/ssd1374/out/partA_onpolicy/train.log

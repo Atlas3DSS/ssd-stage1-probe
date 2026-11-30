@@ -1,0 +1,8 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 5144.59it/s]
+student {"tokens": 48, "items_correct": 0, "items": 4, "teacher_token_fraction": 0.0, "seconds": 3.1}
+teacher {"tokens": 48, "items_correct": 0, "items": 4, "teacher_token_fraction": 1.0, "seconds": 1.1}
+ssd@0.5 {"tokens": 48, "items_correct": 0, "items": 4, "teacher_token_fraction": 0.22916666666666666, "seconds": 1.1}
+ssd@1.0 {"tokens": 48, "items_correct": 0, "items": 4, "teacher_token_fraction": 0.14583333333333334, "seconds": 1.1}
+ssd@2.0 {"tokens": 48, "items_correct": 0, "items": 4, "teacher_token_fraction": 0.08333333333333333, "seconds": 1.1}
+PART_B_DONE 12.2

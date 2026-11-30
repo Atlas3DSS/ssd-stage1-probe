@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "step": 2,
+  "teacher_policy": "ema",
+  "alpha": 0.01,
+  "sync_every_n_steps": 1,
+  "updates": 2,
+  "update_steps": [
+    1,
+    2
+  ]
+}

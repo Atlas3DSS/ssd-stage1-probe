@@ -1,0 +1,4 @@
+7c7
+< eval_data: scratch/data/scienceqa/eval.json
+---
+> eval_data: scratch/data/scienceqa/eval_sub.json

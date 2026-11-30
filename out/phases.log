@@ -1,0 +1,13 @@
+[2026-11-30T03:10:52Z] setup start
+[2026-11-30T03:13:19Z] setup done
+[2026-11-30T03:13:34Z] partb selftest rc=0
+[2026-11-30T03:13:35Z] smoke onpolicy start
+[2026-11-30T03:13:35Z] partb start
+[2026-11-30T03:19:25Z] smoke onpolicy rc=0
+[2026-11-30T03:26:32Z] partb rc=0
+[2026-11-30T03:26:34Z] smoke ssd start
+[2026-11-30T03:31:40Z] smoke ssd rc=0
+[2026-11-30T03:31:41Z] arm ssd start steps=24 eval_every=12
+[2026-11-30T03:41:46Z] arm ssd rc=0
+[2026-11-30T03:41:46Z] arm onpolicy start steps=24 eval_every=12
+[2026-11-30T03:50:50Z] arm onpolicy rc=0

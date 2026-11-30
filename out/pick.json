@@ -1,0 +1,17 @@
+{
+  "budget_s": 911.0,
+  "detail": {
+    "ssd": {
+      "step_s": 13.426727705867961,
+      "eval_s": 166.54791316878982,
+      "startup_incl_first_step_s": 97.52544403076172
+    },
+    "onpolicy": {
+      "step_s": 14.822592095006257,
+      "eval_s": 113.78091584402137,
+      "startup_incl_first_step_s": 103.36115503311157
+    }
+  },
+  "steps": 24,
+  "eval_every": 12
+}

@@ -1,0 +1,6 @@
+Cloning into '/workspace/ssd1374/SpeculativeSelfDistillation/third_party/sdft'...
+Saving the dataset (0/1 shards):   0%|          | 0/2674 [00:00<?, ? examples/s]Saving the dataset (1/1 shards): 100%|██████████| 2674/2674 [00:00<00:00, 389361.88 examples/s]Saving the dataset (1/1 shards): 100%|██████████| 2674/2674 [00:00<00:00, 381546.82 examples/s]
+Saved 2674 rows to /workspace/ssd1374/SpeculativeSelfDistillation/scratch/data/builds/scienceqa/
+  columns: ['prompt', 'teacher_prompt', 'answer', 'chat_template_kwargs']
+  metadata: /workspace/ssd1374/SpeculativeSelfDistillation/scratch/data/builds/scienceqa/metadata.json
+scienceqa: 2674 training rows -> /workspace/ssd1374/SpeculativeSelfDistillation/scratch/data/builds/scienceqa; 507 evaluation rows -> /workspace/ssd1374/SpeculativeSelfDistillation/scratch/data/scienceqa/eval.json
