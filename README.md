@@ -51,3 +51,7 @@ To verify the summary and paired tests locally (both scripts rewrite their `.jso
 python3 summarize_stage1.py out
 python3 stage1_paired_tests.py out
 ```
+
+## License & Upstream Attribution
+
+Original analysis scripts, reports, and probe summaries in this repository are released under the [Apache License 2.0](LICENSE), matching upstream [`ShayanTalaei/SpeculativeSelfDistillation`](https://github.com/ShayanTalaei/SpeculativeSelfDistillation) (`Apache-2.0`). Evaluation prompts and reference answers appearing inside `out/*/eval_rollouts.jsonl` come from [`hicai-zju/SciKnowEval`](https://huggingface.co/datasets/hicai-zju/SciKnowEval) (`MIT` license) and remain subject to its MIT license.
