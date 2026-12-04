@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Summarise #1374 Stage 1 from the copied-back run folder. Usage: summarize_stage1.py [OUT_DIR]
+"""Summarise the SSD Stage 1 probe from the copied-back run folder. Usage: summarize_stage1.py [OUT_DIR]
 
 Reads only files the upstream trainers and part_b_inflection.py wrote; anything absent is reported as missing,
 never filled in. Writes stage1_summary.json beside this script and prints the same content as text.

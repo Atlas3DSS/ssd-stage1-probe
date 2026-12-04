@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Paired comparisons on the 128 shared evaluation questions of #1374 Stage 1, from each run's eval_rollouts.jsonl.
+"""Paired comparisons on the 128 shared evaluation questions of the SSD Stage 1 probe, from each run's eval_rollouts.jsonl.
 
 Exact two-sided McNemar test on the discordant questions. Also counts replies that never closed their answer tag,
 since a reply cut at the 1,024-token limit scores 0 whatever it was heading for. Writes stage1_paired_tests.json.
