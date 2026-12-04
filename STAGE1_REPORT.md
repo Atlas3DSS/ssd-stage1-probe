@@ -1,6 +1,6 @@
-# #1374 Stage 1: Speculative Self-Distillation against on-policy, and the inflection-token probe
+# Stage 1: Speculative Self-Distillation against on-policy, and the inflection-token probe
 
-2026-11-30 UTC. Repository `ShayanTalaei/SpeculativeSelfDistillation` at `cccf657b`, Qwen3-4B-Instruct-2507, SciKnowEval
+2026-11-30 UTC. Repository `ShayanTalaei/SpeculativeSelfDistillation` at `cccf657b`, `Qwen/Qwen3-4B-Instruct-2507` (rev `cdbee75f17c01a7cc42f958dc650907174af0554`, `Apache-2.0`), SciKnowEval
 Chemistry L3, one rented machine with two A100 SXM4 80 GB. One run per arm, seed 42.
 
 **Result.** Part B gave a clean measurement. Part A ran both arms to 24 steps: SSD ended ahead (44 against 33 of 128),
